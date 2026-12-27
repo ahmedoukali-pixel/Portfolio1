@@ -1,139 +1,552 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahmed Oukali | Embedded Systems & Environmental Sensing Engineer</title>
-<meta name="description" content="Embedded systems engineer building soil sensors, firmware, Edge AI and the dashboards around them.">
-<meta name="theme-color" content="#060b09">
-<link rel="icon" href="ahmed-assets/logo.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Oukali — Embedded Systems, Electronics & Edge AI Engineer</title>
+  <meta name="description" content="Master 2 engineer in Embedded Systems & Electronics. Custom sensors, low-level firmware, industrial automation, Edge AI, and data-driven engineering dashboards.">
+  <meta name="theme-color" content="#060a08">
+  <link rel="icon" href="ahmed-assets/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<i class="progress" aria-hidden="true"></i><i class="orb o1"></i><i class="orb o2"></i>
-<header class="top"><a class="brand" href="#home"><img src="ahmed-assets/logo.webp" alt="" height="28">Ahmed Oukali</a>
-<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav"><a href="#about">About</a><a href="#work">FLA7PRO</a><a href="#projects">Projects</a><a href="#path">Path</a><a href="#competitions">Competitions</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-orb orb-a" aria-hidden="true"></div>
+  <div class="ambient-orb orb-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
 
-<main>
-<section id="home" class="hero wrap">
- <svg class="traces" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path pathLength="1" d="M0 120H260L320 180H620"/><path pathLength="1" d="M0 560H340L400 500H700L760 440H1200"/><path pathLength="1" d="M1200 90H980L920 150H760"/><circle cx="620" cy="180" r="5"/><circle cx="760" cy="440" r="5"/><circle cx="760" cy="150" r="5"/></svg>
- <div class="hero-text">
-  <p class="kicker"><img class="av" src="ahmed-assets/ahmed.webp" alt="" width="48" height="48">Ahmed Oukali · Tiaret, Algeria</p>
-  <h1>I build sensors that tell farms when to water.</h1>
-  <p class="lead">Embedded systems and electronics engineer. Custom hardware, firmware, signal processing and Edge AI, plus the dashboards and SQL data behind them. M.Sc. in Embedded Systems, ranked 1st in Electronics.</p>
-  <div class="cta"><a class="btn" href="#work">Explore FLA7PRO</a><a class="btn ghost" href="#contact">Get in touch</a></div>
-  <p class="social"><a data-i="github" href="https://github.com/ahmedoukali-pixel" target="_blank" rel="noopener" aria-label="GitHub"></a><a data-i="linkedin" href="https://www.linkedin.com/in/oukali-ahmed/" target="_blank" rel="noopener" aria-label="LinkedIn"></a><a data-i="youtube" href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener" aria-label="YouTube"></a><a data-i="facebook" href="https://www.facebook.com/share/182J3U3Xqq/" target="_blank" rel="noopener" aria-label="Facebook"></a><a data-i="gmail" href="mailto:ahmed.oukali.eng@gmail.com" aria-label="Email"></a></p>
- </div>
- <figure class="probe tilt" aria-label="Illustrative simulation of a multi-depth soil probe">
-  <div class="layers" id="layers"></div>
-  <figcaption id="verdict">Reading probe…</figcaption>
-  <small>Illustrative simulation, not measured data.</small>
- </figure>
-</section>
-<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+  <!-- Navigation Header -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Ahmed Oukali Home">
+      <span class="brand-mark-wrap">
+        <img src="ahmed-assets/logo.webp" alt="OT logo" height="30" class="brand-logo">
+      </span>
+      <span class="brand-name">Ahmed Oukali</span>
+    </a>
 
-<section id="about" class="wrap split">
- <div><h2>About</h2>
-  <p>I'm a Master 2 graduate in Embedded Systems Engineering (Université Ibn Khaldoun de Tiaret, 2024–2025), based in Tiaret. I build systems where the physical world meets software: custom sensors, low-level firmware, signal processing, and AI that turns raw measurements into decisions.</p>
-  <p>My strength is treating the sensor, the circuit, the firmware and the AI as one system. I work with Arduino, ESP32, PIC and STM32, and I integrate Edge AI into embedded and electronic products.</p>
-  <ul class="facts"><li><b>1st</b> in Electronics, Master's cohort</li><li><b>2</b> degrees: Electronic Systems (2021–24), Embedded Systems (2024–25)</li><li><b>3</b> languages: Arabic (native), English, French</li></ul>
-  <dl class="meta"><dt>Now</dt><dd>Industrial automation (PLC, HMI, SCADA) at Tassyir Digital</dd><dt>Before</dt><dd>AI internship at SIINE Academy</dd><dt>Focus</dt><dd>Environmental sensing, Edge AI, precision agriculture</dd></dl></div>
- <div><img class="me tilt" src="ahmed-assets/ahmed.webp" width="400" height="400" alt="Portrait of Ahmed Oukali">
-  <div class="pills"><span data-i="espressif">Embedded systems</span><span data-i="tensorflow">AI integration</span><span data-i="ros">Robotics</span><span data-i="kicad">Electronics</span></div></div>
-</section>
+    <nav id="nav" class="nav" aria-label="Primary navigation">
+      <a href="#aquasentinel" data-i18n="nav.flagship">AquaSentinel AI</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#awards" data-i18n="nav.awards">Awards</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
 
-<section id="work" class="wrap">
- <h2>FLA7PRO: soil moisture profiling for smart irrigation</h2>
- <div class="brandrow"><img class="lg" src="ahmed-assets/fla7pro.png" alt="FLA7PRO logo" height="52"><p>Real-time monitoring and autonomous smart irrigation, documented on <a href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener">youtube.com/@FLA7PRO</a></p></div>
- <div class="feature">
-  <div>
-   <p>Irrigation shouldn't depend on one surface reading. This project builds a vertical soil profile so decisions reflect the root zone.</p>
-   <ul class="ticks">
-    <li>Custom multi-depth probe with helical capacitive electrodes and temperature sensing at several levels</li>
-    <li>Signal conditioning (TLV272 stage) and temperature-assisted interpretation</li>
-    <li>Two months of experiments on black, red and brown soils, interpreted with KNN and MLP</li>
-    <li>Local network: nodes cross-check neighbours to flag failed sensors, no cloud needed</li>
-   </ul>
-   <p class="note">Status: laboratory proof-of-concept (TRL-4 style). Roadmap items are planned, not deployed.</p>
-  </div>
-  <ol class="flow"><li>Probe</li><li>Conditioning</li><li>Validation</li><li>KNN / MLP</li><li>Decision</li><li>Dashboard + SQLite log</li></ol>
- </div>
- <div class="road"><div><h3>Roadmap</h3><p>PIC nodes move to STM32 with nRF links, feeding a Raspberry Pi hub with dashboard, AI and camera.</p></div>
-  <div class="plat"><h3>FLA7PRO platform</h3><p>Live dashboard and data for the project.</p><a id="platform" class="btn" data-url="https://ahmedoukali-pixel.github.io/FLA7PRO-platform/" href="#work">Open the platform</a></div></div>
-</section>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en" class="lang-btn active">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn">FR</button>
+        <button type="button" data-lang="ar" class="lang-btn">ع</button>
+      </div>
+      <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle color theme" title="Dark / Light">
+        <span class="theme-icon" aria-hidden="true">☀</span>
+      </button>
+      <button type="button" id="menuToggle" class="menu-btn" aria-expanded="false" aria-controls="nav" data-i18n="nav.menu">Menu</button>
+    </div>
+  </header>
 
-<section id="projects" class="wrap">
- <h2>Projects</h2>
- <div class="grid">
-  <article class="card"><h3>Smart Lighting Control System</h3><p>AI-powered remote control for home and commercial lighting, with real-time energy optimization and predictive maintenance.</p><p class="chipset"><span data-i="espressif">ESP32</span><span data-i="tensorflow">TensorFlow</span><span data-i="mqtt">MQTT</span><span data-i="react">React Native</span></p><a href="https://github.com/ahmedoukali-pixel/lighting-control" target="_blank" rel="noopener">Code on GitHub</a></article>
-  <article class="card"><h3>Autonomous Robot with AI Vision</h3><p>Autonomous navigation and object recognition using ESP32 and machine learning.</p><p class="chipset"><span data-i="espressif">ESP32</span><span data-i="tensorflow">TF Lite</span><span data-i="opencv">OpenCV</span><span data-i="ros">ROS</span></p><a href="https://github.com/ahmedoukali-pixel/autonomous-robot" target="_blank" rel="noopener">Code on GitHub</a></article>
-  <article class="card"><h3>MAZE GARDEN</h3><p>Interactive web platform for gaming and puzzles, modern UI and responsive layout.</p><p class="chipset"><span data-i="html5">HTML5</span><span data-i="css3">CSS3</span><span data-i="javascript">JavaScript</span><span data-i="github">Pages</span></p><a href="https://hostinghosting144-star.github.io/MAZE_GARDEN./" target="_blank" rel="noopener">Open site</a></article>
-  <article class="card wide"><h3>PCB CATAR COLAR</h3><p>Multi-layer PCB design in Altium Designer with signal-integrity, EMI/EMC and thermal considerations. Click a render to enlarge.</p>
-   <div class="shots"><button data-src="ahmed-assets/pcb-top.webp"><img src="ahmed-assets/pcb-top.webp" alt="PCB top, 3D view" loading="lazy"></button><button data-src="ahmed-assets/pcb-chip.webp"><img src="ahmed-assets/pcb-chip.webp" alt="PCB with microcontroller, 3D view" loading="lazy"></button></div></article>
- </div>
-</section>
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero wrap">
+      <svg class="pcb-traces" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path pathLength="1" d="M0 110H240L300 170H590"/>
+        <path pathLength="1" d="M0 570H320L390 500H710L780 430H1200"/>
+        <path pathLength="1" d="M1200 100H960L900 160H760"/>
+        <circle cx="590" cy="170" r="4.5"/>
+        <circle cx="780" cy="430" r="4.5"/>
+        <circle cx="760" cy="160" r="4.5"/>
+      </svg>
 
-<section id="path" class="wrap">
- <h2>Path</h2>
- <ol class="time">
-  <li><time>Apr 2026 – now</time><h3><img class="lg" src="ahmed-assets/tassyir.png" alt="" height="26">Tassyir Digital</h3><p>Maintaining and upgrading industrial systems: PLC version updates and integration, HMI and SCADA development.</p></li>
-  <li><time>Jan – Apr 2026</time><h3><img class="lg" src="ahmed-assets/aicenter.png" alt="" height="26">AI internship, SIINE Academy</h3><p>AI projects, software development and web-based solutions.</p></li>
-  <li><time>2024 – 2025</time><h3>M.Sc. Embedded Systems Engineering</h3><p>Université Ibn Khaldoun de Tiaret. Ranked 1st in Electronics.</p></li>
-  <li><time>2021 – 2024</time><h3>Degree in Electronic Systems</h3><p>Université Ibn Khaldoun de Tiaret.</p></li>
- </ol>
-</section>
+      <div class="hero-copy">
+        <div class="availability-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Master 2 · Open to R&amp;D, Embedded &amp; Edge AI</span>
+        </div>
 
-<section id="competitions" class="wrap">
- <h2>Competitions</h2>
- <div class="comp">
-  <article><time>Mar 2025</time><h3>INV-TECH Hackathon</h3><p>5G and IoT solutions, Sidi Abdellah Higher School.</p><ul><li>Smart-city prototype using 5G</li><li>Edge computing for IoT</li><li>Predictive maintenance system</li></ul></article>
-  <article><time>Sep 2024</time><h3>Drone Innovation Challenge</h3><p>Autonomous drones for agricultural monitoring and delivery.</p><ul><li>Autonomous navigation</li><li>Object detection</li><li>Real-time telemetry and delivery mechanism</li></ul></article>
-  <article><time>Nov 2023</time><h3>NOVATECH Hackathon, finalist</h3><p>Smart-city and sustainability solutions.</p><ul><li>IoT energy management</li><li>AI-based traffic optimization</li><li>Smart waste management prototype</li></ul></article>
- </div>
- <p class="note">2026: Chipathon, Track B: Circuits for Sensors (OpenLane, Sky130, Magic, Ngspice). Also: Huawei ICT Competition (regional stage) and the Drought Prediction Hackathon (Sudan).</p>
-</section>
+        <p class="kicker">
+          <img class="mini-av" src="ahmed-assets/ahmed.webp" alt="Ahmed Oukali" width="38" height="38">
+          <span data-i18n="hero.kicker">Ahmed Oukali · Tiaret, Algeria</span>
+        </p>
 
-<section id="skills" class="wrap">
- <h2>Skills</h2>
- <div class="skills">
-  <div><h3>Programming languages</h3><p class="chipset"><span data-i="c">C</span><span data-i="cplusplus">C++</span><span data-i="python">Python</span><span data-i="javascript">JavaScript</span><span data-i="openjdk">Java</span><span data-i="mathworks">MATLAB</span><span>Assembly</span><span>VHDL</span><span>Verilog</span></p></div>
-  <div><h3>Microcontrollers & boards</h3><p class="chipset"><span data-i="microchip">PIC16F/18F</span><span data-i="microchip">dsPIC33</span><span data-i="stmicroelectronics">STM32F10x</span><span data-i="espressif">ESP32</span><span data-i="arduino">Arduino</span><span data-i="raspberrypi">Raspberry Pi</span><span>FPGA</span><span>DSP</span></p></div>
-  <div><h3>AI & machine learning</h3><p class="chipset"><span data-i="tensorflow">TensorFlow</span><span data-i="tensorflow">TF Lite</span><span data-i="opencv">OpenCV</span><span data-i="scikitlearn">KNN</span><span data-i="keras">MLP / neural nets</span><span>Computer vision</span><span>Edge AI</span></p></div>
-  <div><h3>Hardware & EDA</h3><p class="chipset"><span data-i="altiumdesigner">Altium</span><span data-i="kicad">KiCad</span><span>Proteus</span><span>Ngspice</span><span>Analog conditioning</span><span>Power electronics</span><span>Signal processing</span></p></div>
-  <div><h3>Web, data & mobile</h3><p class="chipset"><span data-i="html5">HTML5</span><span data-i="css3">CSS3</span><span data-i="javascript">JS</span><span data-i="react">React Native</span><span data-i="sqlite">SQLite</span><span>SQL</span><span data-i="mqtt">MQTT</span></p></div>
-  <div><h3>Systems & tools</h3><p class="chipset"><span data-i="freertos">FreeRTOS</span><span data-i="linux">Embedded Linux</span><span data-i="git">Git</span><span data-i="docker">Docker</span><span>PLC</span><span>HMI</span><span>SCADA</span><span>MPLAB X</span><span>Keil</span></p></div>
- </div>
- <h3 class="sub">Certificates</h3>
- <div class="certs">
-  <div><h3>Advanced Embedded Systems Design</h3><p>RTOS design, embedded C, hardware interfacing, power optimization</p></div>
-  <div><h3>ROS for Beginners</h3><p>Nodes, topics, services, simulation, navigation</p></div>
-  <div><h3>Computer Vision for Robotics</h3><p>OpenCV, object detection, neural networks, visual SLAM</p></div>
-  <div><h3>IoT System Architecture</h3><p>MQTT, CoAP, sensor networks, cloud integration, security</p></div>
-  <div><h3>RTOS Programming (FreeRTOS)</h3><p>Task management, inter-task communication, memory, debugging</p></div>
-  <div><h3>Advanced PCB Design</h3><p>High-speed design, impedance control, signal integrity, manufacturing outputs</p></div>
- </div>
-</section>
+        <h1 data-i18n="hero.title">Engineering smart hardware that turns raw signals into decisions.</h1>
 
-<section id="contact" class="wrap contact">
- <h2>Let's build something together</h2>
- <p>Open to work and collaboration on embedded systems, environmental sensing, Edge AI and smart agriculture.</p>
- <div class="cgrid">
-  <a data-i="gmail" href="mailto:ahmed.oukali.eng@gmail.com"><small>Email</small>ahmed.oukali.eng@gmail.com</a>
-  <a data-i="gmail" href="mailto:controlbyelectronic@gmail.com"><small>Projects</small>controlbyelectronic@gmail.com</a>
-  <a data-i="whatsapp" href="tel:+213658784934"><small>Phone</small>+213 658 784 934</a>
-  <a data-i="github" href="https://github.com/ahmedoukali-pixel" target="_blank" rel="noopener"><small>GitHub</small>ahmedoukali-pixel</a>
-  <a data-i="linkedin" href="https://www.linkedin.com/in/oukali-ahmed/" target="_blank" rel="noopener"><small>LinkedIn</small>oukali-ahmed</a>
-  <a data-i="youtube" href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener"><small>YouTube</small>@FLA7PRO</a>
-  <a data-i="facebook" href="https://www.facebook.com/share/182J3U3Xqq/" target="_blank" rel="noopener"><small>Facebook</small>Ahmed Oukali</a>
-  <a data-i="googlemaps" href="#home"><small>Location</small>Tiaret, Algeria</a>
- </div>
-</section>
-</main>
-<footer class="wrap"><p>© <span id="y"></span> Ahmed Oukali, Tiaret, Algeria. Innovating the future, one circuit at a time.</p></footer>
-<dialog id="lb"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
-<script src="script.js"></script>
+        <p class="lead" data-i18n="hero.lead">
+          Embedded systems and electronics engineer (Master 2, Dec 2026). From multi-layer PCBs and bare-metal firmware to industrial PLC/SCADA automation and Edge AI dashboards — built as one coherent system.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="#projects" data-i18n="hero.ctaProjects">Explore Case Studies</a>
+          <a class="btn ghost" href="assets/cv/Ahmed_Oukali_CV_FR.pdf" download data-i18n="hero.ctaCv">Download CV (FR)</a>
+          <a class="btn subtle" href="#contact" data-i18n="hero.ctaContact">Get in touch</a>
+        </div>
+
+        <div class="social-strip">
+          <a data-i="github" href="https://github.com/ahmedoukali-pixel" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"></a>
+          <a data-i="linkedin" href="https://www.linkedin.com/in/oukali-ahmed/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"></a>
+          <a data-i="kaggle" href="https://www.kaggle.com/oukaliahmed" target="_blank" rel="noopener" aria-label="Kaggle" title="Kaggle"></a>
+          <a data-i="youtube" href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube @FLA7PRO"></a>
+          <a data-i="facebook" href="https://www.facebook.com/share/182J3U3Xqq/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"></a>
+          <a data-i="gmail" href="mailto:ahmed.oukali@univ-tiaret.dz" aria-label="Academic Email" title="Email"></a>
+        </div>
+      </div>
+
+      <!-- Interactive Hardware Probe Simulator -->
+      <aside class="probe-card" aria-label="Interactive AquaSentinel AI / FLA7PRO soil probe simulator">
+        <div class="probe-header">
+          <div>
+            <span class="mono-label">AQUASENTINEL · FLA7PRO</span>
+            <h2 class="probe-title" data-i18n="probe.title">Multi-Depth Root-Zone Simulator</h2>
+          </div>
+          <span class="status-chip" id="probeStatus">LIVE</span>
+        </div>
+
+        <div class="soil-tabs" role="group" aria-label="Soil type selector">
+          <button type="button" class="soil-tab active" data-soil="black" data-i18n="probe.black">Black Soil</button>
+          <button type="button" class="soil-tab" data-soil="red" data-i18n="probe.red">Red Soil</button>
+          <button type="button" class="soil-tab" data-soil="brown" data-i18n="probe.brown">Brown Soil</button>
+        </div>
+
+        <div class="layers" id="layers"></div>
+
+        <div class="probe-controls">
+          <button type="button" class="mini-btn" id="toggleLive" data-i18n="probe.pause">Pause Wave</button>
+          <button type="button" class="mini-btn warn" id="toggleFault" data-i18n="probe.fault">Simulate Sensor Fault</button>
+        </div>
+
+        <div class="probe-footer">
+          <p class="verdict" id="verdict">Reading root zone…</p>
+          <small data-i18n="probe.disclaimer">Illustrative simulation (TRL-4 concept), not measured field data.</small>
+        </div>
+      </aside>
+    </section>
+
+    <!-- IMPACT METRICS BAR -->
+    <section class="wrap metrics-wrap" aria-label="Key milestones">
+      <div class="metrics-bar">
+        <div class="metric-item">
+          <span class="metric-val">1st</span>
+          <span class="metric-lbl" data-i18n="kpi.rank">Ranked in Electronics</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-val">2nd</span>
+          <span class="metric-lbl" data-i18n="kpi.sme">SME 2026 · AgriTech &amp; Biotech</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-val">40/111</span>
+          <span class="metric-lbl" data-i18n="kpi.seminnov">SEM'INNOV CRTSE Final Phase</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-val">0.761</span>
+          <span class="metric-lbl" data-i18n="kpi.auc">DiaInfect Temporal AUC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+    <!-- ABOUT -->
+    <section id="about" class="wrap split">
+      <div class="about-copy">
+        <span class="eyebrow" data-i18n="about.eyebrow">Profile</span>
+        <h2 data-i18n="about.title">Hardware rigor meets intelligent software.</h2>
+        <p data-i18n="about.p1">
+          I'm Ahmed Oukali, a Master 2 graduate in Embedded Systems &amp; Electronics at Université Ibn Khaldoun de Tiaret (December 2026), based in Tiaret, Algeria. I design end-to-end systems where sensors, electronics, low-level firmware, and AI work as one reliable pipeline.
+        </p>
+        <p data-i18n="about.p2">
+          Beyond embedded engineering (PIC, dsPIC, STM32, ESP32, Raspberry Pi 5, Altium Designer), I bridge field requirements with industrial automation (Siemens PLC, HMI, SCADA) and clean, usable monitoring interfaces.
+        </p>
+
+        <dl class="profile-meta">
+          <dt data-i18n="about.nowLbl">Now</dt>
+          <dd data-i18n="about.nowVal">Technical Team &amp; Commercial at Tassyir Digital Agency (PLC / HMI / SCADA &amp; client-engineering coordination)</dd>
+          <dt data-i18n="about.beforeLbl">Before</dt>
+          <dd data-i18n="about.beforeVal">Software Dev Team &amp; Robotics Instructor at SIINE Academy (Dec 2025 – Apr 2026)</dd>
+          <dt data-i18n="about.langLbl">Languages</dt>
+          <dd data-i18n="about.langVal">Arabic (native) · French (intermediate) · English (intermediate)</dd>
+          <dt data-i18n="about.focusLbl">Research Focus</dt>
+          <dd data-i18n="about.focusVal">Edge AI, smart sensor reliability, signal conditioning, precision agriculture &amp; computer vision</dd>
+        </dl>
+      </div>
+
+      <div class="portrait-col">
+        <div class="portrait-frame">
+          <div class="portrait-inner">
+            <img src="ahmed-assets/ahmed.webp" width="600" height="600" alt="Portrait of Ahmed Oukali">
+          </div>
+          <div class="portrait-caption">
+            <span class="mono-label">TIARET, DZ · 35.37°N</span>
+            <span data-i18n="about.caption">Embedded &amp; Edge AI</span>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span data-i="espressif">Embedded</span>
+          <span data-i="tensorflow">Edge AI</span>
+          <span data-i="ros">Robotics</span>
+          <span data-i="altiumdesigner">PCB / EDA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP: AQUASENTINEL AI / FLA7PRO -->
+    <section id="aquasentinel" class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="flag.eyebrow">Flagship R&amp;D System</span>
+          <h2 data-i18n="flag.title">AquaSentinel AI · FLA7PRO</h2>
+        </div>
+        <div class="brand-badge-white">
+          <img src="ahmed-assets/fla7pro.png" alt="FLA7PRO brand logo" height="38">
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-main">
+          <div class="tag-row">
+            <span class="status-tag dev" data-i18n="status.dev">In Development · TRL-4 Lab PoC</span>
+            <span class="status-tag award">SME 2026 · 2nd AgriTech</span>
+            <span class="status-tag award">SEM'INNOV · 40/111</span>
+          </div>
+          <p class="feature-lead" data-i18n="flag.lead">
+            Multi-depth soil moisture and temperature profiling for root-zone hydrological reconstruction and reliability-aware smart irrigation.
+          </p>
+          <ul class="clean-list">
+            <li data-i18n="flag.b1">Custom multi-depth probe combining helical capacitive electrodes with thermal sensing across the root profile.</li>
+            <li data-i18n="flag.b2">Analog front-end &amp; signal conditioning stage (TLV272) for stable acquisition before digital filtering.</li>
+            <li data-i18n="flag.b3">Research on faulty-sensor detection via local neighbor cross-checking and dry / wet / saturated state interpretation.</li>
+            <li data-i18n="flag.b4">Two months of lab tests across black, red, and brown soils evaluated with KNN and MLP models.</li>
+          </ul>
+          <p class="honest-note" data-i18n="flag.note">
+            Transparency note: Full field autonomy and long-term outdoor performance are still under validation; roadmap components are planned, not yet deployed.
+          </p>
+        </div>
+
+        <ol class="pipeline" aria-label="System architecture pipeline">
+          <li><span>01</span><strong data-i18n="pipe.1">Custom Probe</strong><small>Capacitive + Temp</small></li>
+          <li><span>02</span><strong data-i18n="pipe.2">Conditioning</strong><small>Analog / TLV272</small></li>
+          <li><span>03</span><strong data-i18n="pipe.3">Embedded MCU</strong><small>PIC · dsPIC · STM32</small></li>
+          <li><span>04</span><strong data-i18n="pipe.4">Sensor Validation</strong><small>Cross-check Logic</small></li>
+          <li><span>05</span><strong data-i18n="pipe.5">Edge Inference</strong><small>KNN / MLP</small></li>
+          <li><span>06</span><strong data-i18n="pipe.6">Local Interface</strong><small>Dashboard + SQLite</small></li>
+        </ol>
+      </div>
+
+      <div class="sub-grid-2">
+        <div class="sub-card">
+          <h3 data-i18n="flag.roadTitle">Hardware Roadmap &amp; Recognition</h3>
+          <p data-i18n="flag.roadText">
+            Target architecture transitions PIC sensor nodes toward STM32 with nRF24L01 wireless links feeding a Raspberry Pi 5 hub. Selected for SME 2026 (2nd, AgriTech &amp; Biotech), SEM'INNOV – CRTSE (ref. SEM26-0081), Moustachir / PAIDEL-DZ EcoShift (Tiaret IJI 2026), and Riwam Innovation Selection (16/60).
+          </p>
+        </div>
+        <div class="sub-card accent-card">
+          <h3 data-i18n="flag.platTitle">Platform &amp; Documentation</h3>
+          <p data-i18n="flag.platText">Explore the live dashboard concept and watch project demos documented on YouTube @FLA7PRO.</p>
+          <div class="inline-actions">
+            <a class="btn primary sm" href="https://ahmedoukali-pixel.github.io/FLA7PRO-platform/" target="_blank" rel="noopener" data-i18n="flag.openPlat">Open Platform</a>
+            <a class="btn ghost sm" href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener">YouTube @FLA7PRO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & CASE STUDIES -->
+    <section id="projects" class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="proj.eyebrow">Selected Work</span>
+          <h2 data-i18n="proj.title">Projects &amp; Case Studies</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-btn" data-filter="embedded" data-i18n="filter.embedded">Embedded &amp; PCB</button>
+          <button type="button" class="filter-btn" data-filter="ai" data-i18n="filter.ai">AI &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="robotics" data-i18n="filter.robotics">Robotics &amp; IoT</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n="filter.web">Web &amp; UI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Populated dynamically from PROJECTS data in script.js for clean localization & case study modals -->
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experience" class="wrap">
+      <span class="eyebrow" data-i18n="exp.eyebrow">Background</span>
+      <h2 data-i18n="exp.title">Experience &amp; Education</h2>
+
+      <div class="timeline-cols">
+        <div>
+          <h3 class="col-heading" data-i18n="exp.workHeading">Work Experience</h3>
+          <ol class="timeline">
+            <li>
+              <time>Apr 2026 – Present</time>
+              <div class="org-row">
+                <span class="logo-pill sm"><img src="ahmed-assets/tassyir.png" alt="Tassyir Digital" height="22"></span>
+                <h4>Tassyir Digital Agency</h4>
+              </div>
+              <p class="role" data-i18n="exp.tassyirRole">Technical Team Member &amp; Commercial</p>
+              <p data-i18n="exp.tassyirDesc">Industrial automation &amp; digital solutions (PLC upgrades, HMI, SCADA integration), commercial operations, and bridging engineering work with client needs.</p>
+            </li>
+            <li>
+              <time>Dec 2025 – Apr 2026</time>
+              <div class="org-row">
+                <span class="logo-pill sm wide"><img src="ahmed-assets/aicenter.png" alt="SIINE Academy" height="18"></span>
+                <h4>SIINE Academy</h4>
+              </div>
+              <p class="role" data-i18n="exp.siineRole">Software Development Team &amp; Robotics Instructor</p>
+              <p data-i18n="exp.siineDesc">Contributed to software and web projects (including MAZE GARDEN) and led hands-on robotics instruction and learner mentoring.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <h3 class="col-heading" data-i18n="exp.eduHeading">Education &amp; Credentials</h3>
+          <ol class="timeline">
+            <li>
+              <time>7 Dec 2026</time>
+              <h4>Master 2 — Embedded Systems &amp; Electronics</h4>
+              <p data-i18n="edu.m2">Université Ibn Khaldoun de Tiaret, Faculty of Applied Sciences, Dept. of Electrical Engineering.</p>
+            </li>
+            <li>
+              <time>23 Nov 2025</time>
+              <h4>Innov Tech — Sidi Abdallah</h4>
+              <p data-i18n="edu.innov">Technical innovation &amp; engineering certification program.</p>
+            </li>
+            <li>
+              <time>6 Aug 2024</time>
+              <h4>Licence — Electronics</h4>
+              <p data-i18n="edu.lic">Université Ibn Khaldoun de Tiaret · Ranked 1st in Electronics.</p>
+            </li>
+            <li>
+              <time>4 Jul 2024</time>
+              <h4>Startup Certificate</h4>
+              <p data-i18n="edu.startup">Université de Tiaret.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETITIONS & DISTINCTIONS -->
+    <section id="awards" class="wrap">
+      <span class="eyebrow" data-i18n="aw.eyebrow">Recognition</span>
+      <h2 data-i18n="aw.title">Competitions &amp; Distinctions</h2>
+
+      <div class="awards-grid">
+        <article class="award-card featured">
+          <div class="award-top">
+            <span class="mono-label">ORAN · 18 NOV 2026</span>
+            <span class="award-badge">2nd Place</span>
+          </div>
+          <h3>SME 2026 — National Competition</h3>
+          <p data-i18n="aw.sme">Official Finalist with AquaSentinel AI. Selected among 16 out of 60 projects in AgriTech &amp; Biotech (2nd place reported in track).</p>
+        </article>
+
+        <article class="award-card">
+          <div class="award-top">
+            <span class="mono-label">REF · SEM26-0081</span>
+            <span class="award-badge">Final Phase</span>
+          </div>
+          <h3>SEM'INNOV — CRTSE</h3>
+          <p data-i18n="aw.seminnov">Selected among 40 projects out of 111 applications in AI &amp; Energy Efficiency.</p>
+        </article>
+
+        <article class="award-card">
+          <div class="award-top">
+            <span class="mono-label">NOV 2026</span>
+            <span class="award-badge">3rd Place</span>
+          </div>
+          <h3>INAPI / WIPO (OMPI) 2026</h3>
+          <p data-i18n="aw.inapi">World IP Examiners Day — 3rd place reported in the Trademarks category.</p>
+        </article>
+
+        <article class="award-card">
+          <div class="award-top">
+            <span class="mono-label">MAR 2025</span>
+            <span class="award-badge">Special Prize</span>
+          </div>
+          <h3>INV-TECH 2025</h3>
+          <p data-i18n="aw.invtech">5G &amp; IoT Hackathon, Sidi Abdellah — Special Prize for smart-city, edge computing, and predictive maintenance concepts.</p>
+        </article>
+
+        <article class="award-card">
+          <div class="award-top">
+            <span class="mono-label">SEP 2024</span>
+            <span class="award-badge">Finalist</span>
+          </div>
+          <h3>Drone Innovation Challenge 2024</h3>
+          <p data-i18n="aw.drone">Autonomous agricultural drones: navigation, object detection, and real-time telemetry.</p>
+        </article>
+
+        <article class="award-card">
+          <div class="award-top">
+            <span class="mono-label">NOV 2023</span>
+            <span class="award-badge">Finalist</span>
+          </div>
+          <h3>NOVATECH Hackathon 2023</h3>
+          <p data-i18n="aw.nova">Smart-city sustainability track: IoT energy management, traffic optimization, and smart waste prototype.</p>
+        </article>
+      </div>
+
+      <div class="mentions-strip">
+        <span class="mono-label" data-i18n="aw.moreLbl">Additional Selections &amp; Programs:</span>
+        <div class="pill-row">
+          <span>Moustachir / PAIDEL-DZ EcoShift (Tiaret IJI 2026)</span>
+          <span>Riwam Innovation Selection (16/60)</span>
+          <span>Huawei ICT 2025–2026 (Computing · Regional)</span>
+          <span>Drought Prediction Hackathon (Sudan)</span>
+          <span>Chipathon 2026 · Track B (Sky130 / Ngspice)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & CERTIFICATES -->
+    <section id="skills" class="wrap">
+      <span class="eyebrow" data-i18n="sk.eyebrow">Capabilities</span>
+      <h2 data-i18n="sk.title">Technical Stack &amp; Training</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3 data-i18n="sk.c1">Embedded &amp; Microcontrollers</h3>
+          <div class="chipset"><span data-i="microchip">PIC12F629</span><span>PIC16F877A</span><span>PIC16F/18F</span><span>dsPIC</span><span data-i="stmicroelectronics">STM32</span><span data-i="espressif">ESP32</span><span data-i="arduino">Arduino</span><span data-i="raspberrypi">Raspberry Pi 5</span><span>FPGA</span><span>DSP</span></div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk.c2">Firmware &amp; Protocols</h3>
+          <div class="chipset"><span data-i="c">Embedded C</span><span data-i="cplusplus">C++</span><span>Assembly</span><span>Bare-Metal</span><span>Register-Level</span><span>ADC / PWM</span><span>SPI / I2C / UART</span><span>nRF24L01</span><span data-i="mqtt">MQTT</span><span>Wi-Fi / BLE</span></div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk.c3">Industrial Automation</h3>
+          <div class="chipset"><span>PLC / API</span><span>HMI / IHM</span><span>SCADA</span><span>Siemens SIMATIC</span><span>STEP 7</span><span>TIA Portal</span><span>WinCC</span></div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk.c4">Electronics &amp; EDA</h3>
+          <div class="chipset"><span data-i="altiumdesigner">Altium Designer</span><span data-i="kicad">KiCad</span><span>Proteus</span><span>Xilinx ISE</span><span>Analog Conditioning</span><span>Multi-Layer PCB</span><span>Power Electronics</span></div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk.c5">AI, ML &amp; Computer Vision</h3>
+          <div class="chipset"><span data-i="python">Python</span><span data-i="tensorflow">TensorFlow Lite</span><span data-i="opencv">OpenCV</span><span data-i="scikitlearn">KNN</span><span>MLP / Neural Nets</span><span>Edge AI</span><span>Model Evaluation</span></div>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="sk.c6">Software, Web &amp; Tools</h3>
+          <div class="chipset"><span data-i="javascript">JavaScript</span><span data-i="openjdk">Java</span><span>Verilog / VHDL</span><span data-i="html5">HTML5 / CSS3</span><span data-i="react">React Native</span><span data-i="sqlite">SQLite</span><span data-i="mathworks">MATLAB / Simulink</span><span>MPLAB X / Keil</span><span data-i="freertos">FreeRTOS</span><span data-i="linux">Linux</span><span data-i="git">Git</span><span data-i="docker">Docker</span></div>
+        </div>
+      </div>
+
+      <h3 class="sub-heading" data-i18n="sk.certHeading">Complementary Technical Training</h3>
+      <div class="certs-grid">
+        <div><h4>Advanced Embedded Systems Design</h4><p>RTOS design, embedded C, hardware interfacing, power optimization</p></div>
+        <div><h4>ROS for Beginners</h4><p>Nodes, topics, services, simulation, autonomous navigation</p></div>
+        <div><h4>Computer Vision for Robotics</h4><p>OpenCV, object detection, neural networks, visual SLAM</p></div>
+        <div><h4>IoT System Architecture</h4><p>MQTT, CoAP, sensor networks, cloud integration, security</p></div>
+        <div><h4>RTOS Programming (FreeRTOS)</h4><p>Task scheduling, IPC, memory management, debugging</p></div>
+        <div><h4>Advanced PCB Design</h4><p>Impedance control, signal integrity, EMI/EMC, manufacturing files</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="wrap contact-section">
+      <div class="contact-layout">
+        <div>
+          <span class="eyebrow" data-i18n="ct.eyebrow">Contact</span>
+          <h2 data-i18n="ct.title">Let's build something reliable together.</h2>
+          <p class="lead-sm" data-i18n="ct.lead">Available for engineering roles, R&amp;D collaborations, and embedded / Edge AI / industrial automation projects.</p>
+
+          <div class="contact-cards">
+            <button type="button" class="c-card copy-trigger" data-copy="ahmed.oukali@univ-tiaret.dz">
+              <span class="mono-label">ACADEMIC EMAIL</span>
+              <strong>ahmed.oukali@univ-tiaret.dz</strong>
+              <small data-i18n="ct.copy">Click to copy</small>
+            </button>
+            <button type="button" class="c-card copy-trigger" data-copy="ahmed.oukali.eng@gmail.com">
+              <span class="mono-label">SECONDARY EMAIL</span>
+              <strong>ahmed.oukali.eng@gmail.com</strong>
+              <small data-i18n="ct.copy">Click to copy</small>
+            </button>
+            <button type="button" class="c-card copy-trigger" data-copy="+213658784934">
+              <span class="mono-label">PHONE / WHATSAPP</span>
+              <strong dir="ltr">+213 658 784 934</strong>
+              <small data-i18n="ct.copy">Click to copy</small>
+            </button>
+            <a class="c-card" href="https://www.kaggle.com/oukaliahmed" target="_blank" rel="noopener">
+              <span class="mono-label">KAGGLE</span>
+              <strong>oukaliahmed</strong>
+              <small data-i18n="ct.visit">Open profile ↗</small>
+            </a>
+          </div>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm">
+          <h3 data-i18n="ct.formTitle">Quick Message</h3>
+          <p class="form-hint" data-i18n="ct.formHint">Opens your email client pre-addressed to ahmed.oukali@univ-tiaret.dz.</p>
+          <label>
+            <span data-i18n="ct.nameLbl">Your Name</span>
+            <input type="text" name="name" required placeholder="Karim Benali">
+          </label>
+          <label>
+            <span data-i18n="ct.subjLbl">Topic</span>
+            <select name="subject">
+              <option value="Embedded Systems / R&D Opportunity">Embedded Systems / R&amp;D Opportunity</option>
+              <option value="Edge AI / Collaboration">Edge AI / Collaboration</option>
+              <option value="AquaSentinel AI / AgriTech">AquaSentinel AI / AgriTech</option>
+              <option value="Industrial Automation (PLC / SCADA)">Industrial Automation (PLC / SCADA)</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="ct.msgLbl">Message</span>
+            <textarea name="message" rows="4" required placeholder="Tell me briefly about your project or role…"></textarea>
+          </label>
+          <button type="submit" class="btn primary full" data-i18n="ct.send">Compose Email ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Ahmed Oukali · Tiaret, Algeria. <span data-i18n="footer.tag">Engineered from silicon to interface.</span></p>
+      <div class="footer-links">
+        <a href="https://github.com/ahmedoukali-pixel" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/oukali-ahmed/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.kaggle.com/oukaliahmed" target="_blank" rel="noopener">Kaggle</a>
+        <a href="https://www.youtube.com/@FLA7PRO" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <dialog id="caseModal" class="case-modal" aria-labelledby="caseTitle">
+    <div class="modal-shell">
+      <div class="modal-head">
+        <div>
+          <span class="status-tag" id="caseStatus">Status</span>
+          <h3 id="caseTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeCase" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="caseBody"></div>
+    </div>
+  </dialog>
+
+  <!-- PCB Lightbox -->
+  <dialog id="lightbox" class="lightbox" aria-label="Image inspector">
+    <div class="lb-inner">
+      <img id="lbImg" alt="">
+      <div class="lb-bar">
+        <span id="lbCaption" class="mono-label"></span>
+        <button type="button" class="btn ghost sm" id="closeLb">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
