@@ -491,8 +491,8 @@
       },
       tags: ['Altium Designer', 'Signal Integrity', 'EMI/EMC', 'Thermal'],
       pcbThumbs: [
-        { src: 'ahmed/pcb-top.webp', cap: 'PCB CATAR COLAR — Top 3D Render' },
-        { src: 'ahmed/pcb-chip.webp', cap: 'PCB CATAR COLAR — Microcontroller Side Render' }
+        { src: 'ahmed-assets/pcb-top.webp', cap: 'PCB CATAR COLAR — Top 3D Render' },
+        { src: 'ahmed-assets/pcb-chip.webp', cap: 'PCB CATAR COLAR — Microcontroller Side Render' }
       ],
       case: {
         problem: {
