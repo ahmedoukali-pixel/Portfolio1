@@ -691,3 +691,30 @@ html[data-theme="light"] .can-seg.active { color: var(--gold); }
   body { background: #fff; color: #000; }
   .wrap { padding-top: 24px; }
 }
+
+/* ===== EcoShift Card Accent & Arabic RTL Refinement ===== */
+.award-card.ecoshift-card {
+  border-color: rgba(94, 226, 170, 0.38);
+  background: linear-gradient(145deg, rgba(94, 226, 170, 0.09), rgba(214, 180, 110, 0.04));
+}
+
+.award-badge.eco-badge {
+  background: rgba(94, 226, 170, 0.16);
+  color: #5ee2aa;
+  border: 1px solid rgba(94, 226, 170, 0.35);
+}
+
+[data-theme="light"] .award-badge.eco-badge {
+  background: rgba(16, 128, 84, 0.12);
+  color: #0e6f49;
+  border-color: rgba(16, 128, 84, 0.3);
+}
+
+html[dir="rtl"] .brand-name,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  letter-spacing: 0;
+}
